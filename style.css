@@ -1,0 +1,235 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff0f5;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+}
+
+.card {
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.hidden {
+    display: none !important;
+    visibility: hidden;
+    opacity: 0;
+}
+
+h1 { color: #ff69b4; }
+
+input, button {
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+button {
+    background-color: #ff69b4;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover { background-color: #ff1493; }
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    padding: 20px;
+}
+
+.photo-card img {
+    width: 100%;
+    border-radius: 10px;
+    border: 5px solid white;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+#cake {
+    font-size: 80px;
+    margin: 20px;
+}
+
+/* Gallery Section Styling */
+.gallery {
+    padding: 20px;
+    background: #fff;
+    margin: 20px 10px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+}
+
+.gallery h2 {
+    text-align: center;
+    color: #ff85a2;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+/* The Grid Layout */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 columns on mobile */
+    gap: 15px; /* Space between photos */
+}
+
+/* Individual Photo Card Design */
+.photo-item {
+    background: #ffffff;
+    padding: 8px; /* White border like a Polaroid */
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.photo-item img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1; /* Makes all photos square and even */
+    object-fit: cover; /* Prevents stretching */
+    border-radius: 8px;
+}
+
+/* Hover/Tap effect */
+.photo-item:active {
+    transform: scale(0.95); /* Shrinks slightly when tapped */
+}
+
+/* Desktop View (if she opens it on a laptop) */
+@media (min-width: 600px) {
+    .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.wish-input-container {
+    margin: 20px 0;
+    padding: 10px;
+}
+
+textarea {
+    width: 90%;
+    max-width: 300px;
+    height: 80px;
+    border-radius: 15px;
+    border: 2px solid #ff85a2;
+    padding: 10px;
+    font-family: 'Poppins', sans-serif;
+    outline: none;
+    resize: none;
+}
+
+#saved-wishes-container {
+    margin-top: 30px;
+    padding: 20px;
+    background: #fff;
+    border-radius: 20px;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+#wishes-list {
+    text-align: left;
+    list-style: none;
+    padding: 0;
+}
+
+.wish-item {
+    display: flex;
+    justify-content: space-between; /* Puts text on left, X on right */
+    align-items: center;
+    background: #fff5f7;
+    padding: 10px 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    border-left: 4px solid #ff85a2;
+}
+
+.delete-wish-btn {
+    background: none;
+    border: none;
+    color: #ff85a2;
+    font-size: 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 0 5px;
+    line-height: 1;
+    width: auto; /* Overrides the 100% width of main buttons */
+}
+
+.delete-wish-btn:hover {
+    color: #ff4d6d;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+footer {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#message-toggle-btn {
+    background-color: #ff85a2;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(255, 133, 162, 0.3);
+    transition: transform 0.2s;
+}
+
+#message-toggle-btn:active {
+    transform: scale(0.95);
+}
+
+.hidden-message {
+    display: none; /* Initially hidden */
+    margin-top: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    line-height: 1.6;
+    color: #555;
+    animation: slideUp 0.4s ease-out;
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Subtle Hover Effect */
+.photo-item:hover img {
+    transform: scale(1.05); /* Zooms in slightly when hovered */
+}
+
+/* Responsive: 1 column on small phones */
+@media (max-width: 480px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+}

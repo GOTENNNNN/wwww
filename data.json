@@ -1,0 +1,22 @@
+{
+  "birthday": "2007-04-29",
+  "anniversaryDate": "2024-05-20T00:00:00",
+  "gallery": [
+    {
+      "url": "1.jpeg",
+      "caption": "Our first memory"
+    },
+    {
+      "url": "a1dcf6b5-78be-4b72-9284-4a0b4ea9c1e1.jpeg",
+      "caption": "A special moment"
+    },
+    {
+      "url": "a3cbbfc7-5bf2-43c2-861d-f998ff9d9950.jpeg",
+      "caption": "Happy day"
+    },
+    {
+      "url": "fe6e210c-7702-4012-ade9-a58dd45852a5.jpeg",
+      "caption": "Forever together"
+    }
+  ]
+}

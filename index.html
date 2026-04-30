@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Birthday Surprise</title>
+    
+    <!-- PWA Settings -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#ff85a2">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="unlock-screen" class="container">
+        <div class="card">
+            <div class="icon">🎁</div>
+            <h1>Special Surprise</h1>
+            <p>Enter your birthdate to unlock your gift:</p>
+            <input type="date" id="birthdate-input">
+            <button onclick="checkDate()">Unlock My Gift</button>
+        </div>
+    </div>
+
+    <div id="main-content" class="hidden">
+        <header><center>
+            <h1>Happy Birthday, Badeth! 🎂</h1>
+            <p>To my beautiful wawawiwa</p>
+        </center></header>
+
+<section class="wish-section">
+    <center>
+        <div id="cake">🎂</div>
+        <h3>Make a Wish, Badeth! ✨</h3>
+        
+        <div class="wish-input-container">
+            <textarea id="wish-input" placeholder="Type your wish here..."></textarea>
+            <br>
+            <button id="wish-btn" onclick="saveWish()">Add to My Wishes</button>
+        </div>
+
+        <div id="saved-wishes-container">
+            <h4>My Birthday Wishes:</h4>
+            <ul id="wishes-list">
+                </ul>
+        </div>
+    </center>
+</section>
+<section class="gallery">
+    <h2>Our Precious Memories</h2>
+    <div class="gallery-grid">
+        <div class="photo-item">
+            <img src="1.jpeg" alt="Memory 1">
+        </div>
+        <div class="photo-item">
+            <img src="a1dcf6b5-78be-4b72-9284-4a0b4ea9c1e1.jpeg" alt="Memory 2">
+        </div>
+        <div class="photo-item">
+            <img src="a3cbbfc7-5bf2-43c2-861d-f998ff9d9950.jpeg" alt="Memory 3">
+        </div>
+        <div class="photo-item">
+            <img src="fe6e210c-7702-4012-ade9-a58dd45852a5.jpeg" alt="Memory 4">
+        </div>
+        <div class="photo-item">
+            <img src="3.jpeg" alt="Memory 5">
+        </div>
+        <div class="photo-item">
+            <img src="2.jpeg" alt="Memory 6">
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-container">
+        <button id="message-toggle-btn" onclick="toggleFooterMessage()">Read My Special Message ❤️</button>
+        
+        <div id="footer-message" class="hidden-message">
+            <p>Happy Happy Birthday to my one and only wawawiwa!! first of all, I'm so proud of you kay bisan ano pa ka drain or ka frustrating sang adlaw mo is gina keri mo man japon, and also thankyou because you're still here with me japon even though damo nata naagyan nga challenges nga duwa😓, and lastly my wish for you is please pasugti nako nga librehon ka bisan one time lang:((( please please pleaseeeeee. HAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHAHA kidding aside, my wish for you deth is always be who you are and ndi b pag kimkima imo nabatyag kis-a, isugid man kanakon b kay here man me always para kanimo, and stay healthy bisan damo2 ka food nga wala gina kaon kay ndika kauyon HAHAHAHAHAHAHAHAHAHA. again, Happy Happy Birthday my wawawiwa!! I LOVE YOU SO MUCH!! ❤️</p>
+        </div>
+    </div>
+</footer>
+    </div>
+
+    <script>
+function makeWish() {
+    document.getElementById("wish-message").classList.remove("hidden");
+}
+</script>
+
+    <script src="script.js"></script>
+    <script>
+        // This script registers the Service Worker so the phone sees it as an App
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('sw.js')
+            .then(() => console.log("PWA Service Worker Registered"))
+            .catch((err) => console.log("SW Registration Failed", err));
+        }
+    </script>
+</body>
+</html>
